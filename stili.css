@@ -1,0 +1,23 @@
+body
+{ background-color:yellow;
+background-image:url('Bildes/bite.gif');
+background-repeat:no-repeat;
+background-position:20% 50%;
+background-attachment:fixed}
+
+
+h2
+{font-family:"Times New Roman",Georgia,Serif;
+font-style:italic;
+font-variant:small-caps;
+font-weight:bold;
+font-size:250%;
+text-align: center;
+color: sienna}
+
+.rindkopas
+{front-size:16x;
+front-weight: bold;
+color: red;
+text-indent: 30px;
+text-aligin: justify;}

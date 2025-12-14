@@ -1,0 +1,83 @@
+
+<html>
+
+<body>
+<html>
+<head>
+<style>
+body {
+  background-color:D3D6F2;
+}
+</style>
+</head>
+
+</body>
+
+<head>
+<meta charset="UTF-8">
+<title>Aptauja par mājdzīvniekiem</title>
+<link rel="stylesheet" href="stils.css">
+</head>
+<body>
+  
+
+<h1>Neliela aptauja par mājdzīvniekiem:</h1>
+
+<form>
+<p>Man ir/nav:</p>
+
+<input type="radio" name="jautājums" value="grauzējs"> Kāds grauzējs<br>
+<input type="radio" name="jautājums" value="suns_kaķis"> Suns/kaķis<br>
+<input type="radio" name="jautājums" value="nav"> Nav neviens dzīvnieks<br>
+<input type="radio" name="jautājums" value="abi"> Gan suns, gan kaķis<br>
+<input type="radio" name="jautājums" value="eksotisks"> Kāds cits eksotisks vai nenosaukts<br>
+</form>
+
+<h1>Iemesli ,kāpēc nevēlies mājdzīvniekus</h1>
+
+<form>
+<input type="checkbox" name="iemesls" value="finanses"> Es vēlos vēl mājdzīvniekus, bet ir finansiālas problēmas<br>
+<input type="checkbox" name="iemesls" value="nevēlos"> Es nevēlos vairāk nevienu/nav neviens un nevēlos<br>
+<input type="checkbox" name="iemesls" value="laiks"> Man ir laika trūkums/bailes, ka nespēšu par visiem parūpēties<br>
+<input type="checkbox" name="iemesls" value="cits"> Man ir kāda cita problēma<br>
+</form>
+
+<h2>Lūdzu novērtē aptauju</h2>
+
+<form>
+<label for="vērtē">Lūdzu novērtē šo aptauju:</label>
+<select id="vērtē" name="vērtē">
+  <option value="10">10/10</option>
+  <option value="9">9/10</option>
+  <option value="8">8/10</option>
+  <option value="7">7/10</option>
+  <option value="6">6/10</option>
+  <option value="5">5/10</option>
+  <option value="4">4/10</option>
+  <option value="3">3/10</option>
+  <option value="2">2/10</option>
+  <option value="1">1/10</option> 
+  <option value="0">0/10</option>
+</select>
+<input type="submit" value="Nosūtīt" onclick="alert('Paldies')">
+</form>
+
+
+<h3>Piezīme</h3>
+<p>Ja vēlies vairāk info, piereģistrējies! Ja nav konts, vari nopirkt pa 0,50 €, un varēsi lasīt, kad gribēsi!</p>
+<p>Ja nevēlies pirkt, ir otrs variants: ielikt 10 par šo pārbaudes darbu. (Taisu šo ar temperatūru)</p>
+
+<h1>Reģistrējies</h1>
+<html>
+<form action="3.LAPA.HTML">
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required><br><br>
+
+<label for="pwd">Parole (min. 8 simboli):</label>
+<input type="password" id="pwd" name="pwd" minlength="8" required><br><br>
+
+<input type="submit" value="Reģistrēties">
+</form>
+
+</body>
+</html>
